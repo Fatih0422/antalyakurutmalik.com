@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gaziantep Yöresel Ürünler — Antalya Kurutmalık</title>
+  <meta name="description" content="Gaziantep yöresel kurutmalıklar, baharatlar, kuruyemiş ve kuru meyveler — Anadolu'nun Tadı Antalya'da.">
+  <style>
+    :root{
+      --red:#c62828;
+      --mustard:#f2a900;
+      --brown:#6b4c3b;
+      --muted:#f7f4f1;
+      --max-width:1100px;
+      --radius:14px;
+      --gap:18px;
+      font-family: Inter, system-ui, -apple-system, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--muted);color:#222;line-height:1.5}
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:28px}
+
+    header{background:linear-gradient(180deg, rgba(198,40,40,0.95), rgba(242,169,0,0.95));color:white;border-radius:18px;padding:28px;margin-bottom:22px}
+    .top{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+    .logo{width:86px;height:86px;flex:0 0 86px;border-radius:12px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .logo img{width:100%;height:100%;object-fit:contain}
+    .brand h1{margin:0;font-size:26px;letter-spacing:0.6px}
+    .brand p{margin:6px 0 0;font-weight:600}
+    .hero-cta{margin-left:auto;display:flex;flex-direction:column;gap:10px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none}
+    .btn-call{background:rgba(255,255,255,0.12);color:white}
+    .btn-wp{background:rgba(0,0,0,0.08);color:white}
+    .hero-img{margin-top:18px;border-radius:12px;overflow:hidden}
+    .hero-img img{width:100%;height:220px;object-fit:cover;display:block;filter:contrast(1.02) saturate(1.05)}
+
+    section{background:white;border-radius:12px;padding:18px;margin-bottom:18px}
+    h2{margin:0 0 12px;font-size:20px;color:var(--brown)}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:var(--gap)}
+    .card{border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,0.06)}
+    .card img{width:100%;height:120px;object-fit:cover;display:block}
+    .card .info{padding:10px}
+    .card .info h3{margin:0;font-size:15px}
+    .card .info p{margin:6px 0 0;font-size:13px;color:#555}
+
+    .about p{margin:0;color:#444}
+    .contact-grid{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;flex-wrap:wrap}
+    .contact-item{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .phone{font-weight:800;color:var(--red)}
+    .address{font-size:14px;color:#555}
+    .wa-btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--mustard);color:#3b2a1f;font-weight:800;text-decoration:none}
+
+    footer{text-align:center;font-size:13px;color:#666;padding:18px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="top">
+        <div class="logo"><img src="logo.png" alt="Gaziantep Yöresel Ürünler Logo"></div>
+        <div class="brand">
+          <h1>Gaziantep Yöresel Ürünler</h1>
+          <p><strong>Anadolu'nun Tadı Antalya'da</strong></p>
+          <p style="margin-top:6px;font-size:13px;color:rgba(255,255,255,0.92)">Kurutmalık sebzeler, baharatlar, kuru meyve ve daha fazlası.</p>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-call" href="tel:+905320577519">Ara: 0532 057 75 19</a>
+          <a class="btn wa-btn" href="https://wa.me/905320577519" target="_blank" rel="noopener">WhatsApp ile Sipariş</a>
+        </div>
+      </div>
+      <div class="hero-img" style="margin-top:16px">
+        <img src="https://via.placeholder.com/1400x220?text=Kurutmalıklar" alt="Kurutmalıklar - Gaziantep lezzetleri">
+      </div>
+    </header>
+
+    <section id="urunler">
+      <h2>Kurutmalık Ürünlerimiz</h2>
+      <div class="products">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x120?text=Patlican" alt="Kurutulmuş Patlıcan">
+          <div class="info"><h3>Kurutulmuş Patlıcan</h3><p>Gaziantep usulü, güneşte doğal olarak kurutulmuş patlıcan.</p></div>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x120?text=Biber" alt="Kurutulmuş Biber">
+          <div class="info"><h3>Kurutulmuş Biber</h3><p>Acılı ve tatlı çeşitleriyle mutfağınıza Antep ateşi katın.</p></div>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x120?text=Baharatlar" alt="Baharatlar">
+          <div class="info"><h3>Baharatlar</h3><p>Özenle seçilmiş Anadolu baharatları — taze, aromatik.</p></div>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x120?text=Kuru+Kayisi" alt="Kuru Kayısı">
+          <div class="info"><h3>Kuru Kayısı</h3><p>Doğal kurutulmuş, dolgun ve lezzetli kayısılarımız.</p></div>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x120?text=Ceviz" alt="Ceviz İçi">
+          <div class="info"><h3>Ceviz İçi</h3><p>Çerezlik, taze kırılmış ceviz içi — tatlı ve tuzlu tariflere uyumlu.</p></div>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x120?text=Hurma" alt="Hurma">
+          <div class="info"><h3>Hurma</h3><p>Yumuşak ve doğal hurmalar — tatlı ihtiyaçlarına doğal çözüm.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>Hakkımızda</h2>
+      <p>Gaziantep Yöresel Ürünler olarak amacımız; Anadolu'nun seçkin kurutmalıklarını, baharatlarını ve kuru meyvelerini Antalya'ya getirmek. Ürünlerimiz doğal yöntemlerle hazırlanır, katkı maddesi içermez. Size güvenilir ve lezzetli ürünler sunmak için özenle çalışıyoruz.</p>
+    </section>
+
+    <section class="contact">
+      <h2>İletişim</h2>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-item"><strong>Telefon:</strong> <a class="phone" href="tel:+905320577519">0532 057 75 19</a></div>
+          <div style="height:8px"></div>
+          <div class="contact-item"><strong>Adres:</strong> <span class="address">Muratpaşa Mah. 562. Sok. No: 23/A, Muratpaşa / Antalya</span></div>
+        </div>
+        <div>
+          <a class="wa-btn" href="https://wa.me/905320577519" target="_blank" rel="noopener">WhatsApp ile Hemen Mesaj Gönder</a>
+        </div>
+      </div>
+      <div style="margin-top:12px;font-size:13px;color:#666">Sosyal medya hesaplarınızı oluşturduğunuzda buraya eklenecektir.</div>
+    </section>
+
+    <footer>
+      © 2025 Gaziantep Yöresel Ürünler — antalyakurutmalik.com · Tüm hakları saklıdır.
+    </footer>
+  </div>
+</body>
+</html>
